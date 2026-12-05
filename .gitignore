@@ -1,0 +1,6 @@
+# 生成物（GitHub Actionsが毎回作る）
+public/
+# RSSの保存分（手元用）
+data/
+__pycache__/
+*.pyc
